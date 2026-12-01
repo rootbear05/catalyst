@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Catalyst — Chemistry Learning &amp; Solver</title>
+  <meta name="description" content="Catalyst: learn, practice, and solve chemistry — significant figures, dimensional analysis, moles, electron configuration, intermolecular forces, bonding, and stoichiometry.">
+  <meta name="theme-color" content="#dce8f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171a2e" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Catalyst">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Silkscreen:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div id="splash" class="splash" aria-hidden="true">
+    <div class="splash-inner">
+      <img src="assets/chemistry/9ad455cdb276cf6c379b5114251c8dac-removebg-preview.png" alt="" class="splash-flask" width="96" height="120">
+      <div class="splash-title pixel">CATALYST</div>
+      <div class="splash-bar"><span></span></div>
+    </div>
+  </div>
+
+  <div class="app">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a href="#/" class="brand">
+        <img src="assets/icons/logo-mark.png" alt="" width="40" height="40">
+        <span class="brand-name pixel">Catalyst</span>
+      </a>
+      <nav id="side-nav" class="side-nav"></nav>
+      <div class="sidebar-foot">
+        <button class="btn btn-ghost btn-sm sound-toggle" type="button" data-action="sound" aria-label="Sound settings" aria-expanded="false" aria-controls="sound-panel"></button>
+        <button class="btn btn-ghost btn-sm theme-toggle" type="button" data-action="toggle-theme" aria-label="Toggle dark mode"></button>
+      </div>
+    </aside>
+
+    <header class="topbar">
+      <a href="#/" class="brand">
+        <img src="assets/icons/logo-mark.png" alt="" width="32" height="32">
+        <span class="brand-name pixel">Catalyst</span>
+      </a>
+      <div class="topbar-actions">
+        <a href="#/library" class="icon-btn" aria-label="Chemistry Library" data-icon="library"></a>
+        <button class="icon-btn sound-toggle" type="button" data-action="sound" aria-label="Sound settings" aria-expanded="false" aria-controls="sound-panel"></button>
+        <button class="icon-btn theme-toggle" type="button" data-action="toggle-theme" aria-label="Toggle dark mode"></button>
+      </div>
+    </header>
+
+    <main id="main" class="main" tabindex="-1">
+      <noscript><div class="card pad">Catalyst needs JavaScript to run. Please enable it in your browser.</div></noscript>
+    </main>
+
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Main navigation"></nav>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="sound-panel" class="sound-panel" role="dialog" aria-label="Sound settings" hidden></div>
+
+  <script src="js/core/util.js"></script>
+  <script src="js/core/icons.js"></script>
+  <script src="js/core/store.js"></script>
+  <script src="js/core/audio.js"></script>
+  <script src="js/data/elements.js"></script>
+  <script src="js/chem/sigfigs.js"></script>
+  <script src="js/chem/formula.js"></script>
+  <script src="js/chem/units.js"></script>
+  <script src="js/chem/electrons.js"></script>
+  <script src="js/data/molecules.js"></script>
+  <script src="js/chem/naming.js"></script>
+  <script src="js/chem/calc.js"></script>
+  <script src="js/data/topics.js"></script>
+  <script src="js/data/questions.js"></script>
+  <script src="js/data/library.js"></script>
+  <script src="js/data/connections.js"></script>
+  <script src="js/ui/components.js"></script>
+  <script src="js/ui/solvers.js"></script>
+  <script src="js/ui/views.js"></script>
+  <script src="js/ui/practice.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
